@@ -1,0 +1,21 @@
+h1 {
+  color: darkslateblue;
+  border: 2px solid black;
+  padding: 10px;
+}
+
+h2 {
+  color: darkslateblue;
+}
+
+table {
+  margin-bottom: 30px;
+}
+
+ol {
+  margin-bottom: 30px;
+}
+
+form {
+  margin-bottom: 30px;
+}
