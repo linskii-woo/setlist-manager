@@ -11,7 +11,7 @@ function songHinzufuegen() {
         let liste = document.getElementById("songliste");
         let neuerEintrag = document.createElement("li");
         neuerEintrag.id = "liste-" + aktuelleId;
-        neuerEintrag.innerHTML = songname + " - " + kuenstler;
+        neuerEintrag.innerHTML = "<span class=\"sortier-griff\">≡</span> " + songname + " - " + kuenstler;
         liste.appendChild(neuerEintrag);
     }
 
@@ -37,7 +37,7 @@ function statusGeaendert(dropdown) {
         let liste = document.getElementById("songliste");
         let neuerEintrag = document.createElement("li");
         neuerEintrag.id = listeId;
-        neuerEintrag.innerHTML = songname + " - " + kuenstler;
+        neuerEintrag.innerHTML = "<span class=\"sortier-griff\">≡</span> " + songname + " - " + kuenstler;
         liste.appendChild(neuerEintrag);
     }
 }
@@ -49,6 +49,11 @@ function songLoeschen(button) {
     if (listenEintrag !== null) {
         listenEintrag.remove();
     }
-    
     zeile.remove();
 }
+
+// SortableJS aktivieren – macht die Setlist per Drag & Drop sortierbar
+Sortable.create(document.getElementById("songliste"), {
+    handle: ".sortier-griff", // nur am ≡ Symbol kann man anfassen
+    animation: 150            // 150ms Animation beim Verschieben
+});

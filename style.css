@@ -19,3 +19,9 @@ ol {
 form {
   margin-bottom: 30px;
 }
+
+.sortier-griff {
+    cursor: grab;
+    margin-right: 8px;
+    color: gray;
+}
